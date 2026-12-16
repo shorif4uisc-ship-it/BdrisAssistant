@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark}body{margin:0;padding:12px;font:13px 'Noto Sans Bengali',system-ui}
+h1{font-size:16px;margin:0 0 8px;color:#00845f}fieldset{border:1px solid #8886;border-radius:8px;margin:0 0 8px}
+label{display:block;margin:5px 0}input,select{box-sizing:border-box;width:100%;padding:6px;font:inherit}
+button{width:100%;margin-top:6px;padding:8px;border:0;border-radius:6px;background:#00684a;color:#fff;font:inherit;cursor:pointer}
+#msg{margin-top:8px;white-space:pre-line}
+</style>
+<h1>BDRIS সহায়ক</h1>
+<button onclick="App.close()">ফরমে ফিরে যান</button><button id="doc" hidden></button>
+<fieldset><legend>ব্যক্তির তথ্য</legend><div id="person"></div></fieldset>
+<fieldset><legend>গ্রাম</legend><label>সংরক্ষিত গ্রাম<select id="sel"></select></label><div id="addr"></div><button id="save">গ্রাম সংরক্ষণ করুন</button></fieldset>
+<button id="fill">এই ফরম পূরণ করুন</button>
+<fieldset><legend>ঘর চিনিয়ে দিন (ভুল হলে)</legend><select id="key"></select><button id="teach">এরপর পেজের ঘরে ক্লিক করব</button></fieldset>
+<div id="msg" role="status"></div>
+<script src="stub.js"></script><script src="translit.js"></script><script src="popup.js"></script>
